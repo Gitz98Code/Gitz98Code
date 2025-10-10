@@ -3,7 +3,7 @@
 *BSc in Software Engineering Undergraduate | Backend Developer | Enthusiast of Clean Architecture*
 
 ## 📌 Profile Summary
-I am an undergraduate student in **BSc (Hons) Software Engineering** with a strong passion for **backend development**. I enjoy building robust and efficient systems, learning new technologies like **Java** and **Spring Boot**, and applying my knowledge to solve real-world problems. I am also familiar with **frontend technologies** like HTML, CSS, JavaScript, and Angular, which helps me understand the full flow of applications. I focus on writing clean, maintainable code and continuously improving my skills through projects and hands-on experience.
+I am an undergraduate student in **BSc in Software Engineering** with a strong passion for **backend development**. I enjoy building robust and efficient systems, learning new technologies like **Java** and **Spring Boot**, and applying my knowledge to solve real-world problems. I am also familiar with **frontend technologies** like HTML, CSS, JavaScript, and Angular, which helps me understand the full flow of applications. I focus on writing clean, maintainable code and continuously improving my skills through projects and hands-on experience.
 
 ## 💼 Key Areas of Focus
 - 🔹 Backend Development with Java, Spring Boot & Node.js  
